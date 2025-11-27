@@ -1,0 +1,65 @@
+{
+    "home": {
+        "job_title": "Software Developer...",
+         "description": "Creating efficient web and software solutions with modern technologies",
+        "profile_img": "img/profile img.jpeg",
+        "about": "I am a 2nd-year BCA student with a strong passion for software development.\nI enjoy building web and software projects using technologies like Java, Spring Boot, ReactJS, and SQL.\nI am also actively improving my problem-solving skills and have solved over 200+ problems on LeetCode, which has strengthened my understanding of data structures and algorithms.\nI love learning new concepts, writing clean and efficient code, and creating applications that actually solve real problems.\nI have hands-on experience with Git and GitHub, responsive web design, and database handling using MySQL.\nMy goal is to become a skilled software developer who can work on impactful projects, collaborate with teams, and continuously improve through real-world development experience.",
+        "education": "St. Peter’s Institute of Higher Education and Research, Chennai (Avadi)<br>Bachelor of Computer Applications (BCA) - 2024 - 2027<br>Scored: 82% (Current)",
+        "internship": [
+            "Web Development Intern – CodSoft (Nov 2025 to Dec 2025)\n- Selected as a virtual Web Development intern at CodSoft.\nWorking on tasks like creating a portfolio website, landing page, and calculator.\nGaining hands-on experience and improving web development skills."
+        ]
+    },
+    "skills": {
+        "technical": [
+            "JAVA",
+            "SPRING BOOT",
+            "C",
+            "MYSQL",
+            "JDBC",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "ReactJS",
+            "GIT & GITHUB",
+            "LINUX",
+            "Azure"
+        ],
+        "core": [
+            "Object-Oriented Programming System (OOPS)",
+            "Operating System (OS)",
+            "Computer Networks (CN)",
+            "Database Management System (DBMS)",
+            "Data Structures and Algorithms (DSA)",
+            "Software Engineer",
+            "Entity-Relationship Diagram (ERD)",
+            "Software Development Life Cycle (SDLC)",
+            "Artificial Intelligence (AI)"
+        ]
+    },
+    "projects": [
+        {
+            "title": "Project 1",
+            "description": "Not Available",
+            "link": ""
+        },
+        {
+            "title": "Project 2",
+            "description": "Not Available",
+            "link": ""
+        },
+        {
+            "title": "Project 3",
+            "description": "Not Available",
+            "link": ""
+        },
+        {
+            "title": "Project 4",
+            "description": "Not Available",
+            "link": ""
+        }
+    ],
+    "leetcode": {
+        "leetImg": "img/leetcode.png",
+        "profile": "https://leetcode.com/u/im_parthiban/"
+    }
+}
